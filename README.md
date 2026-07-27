@@ -1,74 +1,233 @@
-<<<<<<< HEAD
-# Getting Started with Create React App
+# 📖 TextMaster
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A React-based web application that allows users to analyze and manipulate text efficiently. It provides multiple text transformation utilities such as uppercase, lowercase, title case conversion, extra space removal, copy to clipboard, italic formatting, and text statistics.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 🚀 Features
 
-### `npm start`
+- Convert text to UPPERCASE
+- Convert text to lowercase
+- Convert text to Title Case
+- Remove Extra Spaces
+- Copy Text to Clipboard
+- Convert Text into Italic Style
+- Clear Text
+- Live Text Summary
+  - Word Count
+  - Character Count
+  - Reading Time
+- Live Preview
+- Responsive UI
+- Dark & Light Mode
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## 🛠️ Technologies Used
 
-### `npm test`
+- React.js
+- JavaScript (ES6)
+- HTML5
+- CSS3
+- Bootstrap 5
+- React Hooks
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+## 📂 Project Structure
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+```
+TextMaster/
+│
+├── public/
+│   ├── favicon.ico
+│   ├── index.html
+│
+├── src/
+│   ├── components/
+│   │   ├── Navbar.js
+│   │   ├── TextForm.js
+│   │   ├── About.js
+│   │
+│   ├── App.js
+│   ├── App.css
+│   ├── index.js
+│   ├── index.css
+│
+├── package.json
+├── README.md
+```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+---
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## ⚙️ Installation
 
-### `npm run eject`
+Clone the repository
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+```bash
+git clone <repository-url>
+```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Navigate to project
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+```bash
+cd TextMaster
+```
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+Install dependencies
 
-## Learn More
+```bash
+npm install
+```
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+Start the application
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+```bash
+npm start
+```
 
-### Code Splitting
+Open
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+```
+http://localhost:3000
+```
 
-### Analyzing the Bundle Size
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+## 💡 Functionalities
 
-### Making a Progressive Web App
+### 1. Uppercase Converter
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+Converts the entered text into uppercase.
 
-### Advanced Configuration
+Example
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+Input
 
-### Deployment
+```
+hello world
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+Output
 
-### `npm run build` fails to minify
+```
+HELLO WORLD
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
-=======
-# Text-Formatter
->>>>>>> 0207892eb9e16e1809d23123bd07c61f396e8ad3
+---
+
+### 2. Lowercase Converter
+
+Converts the entered text into lowercase.
+
+---
+
+### 3. Title Case Converter
+
+Converts every word's first letter into uppercase.
+
+Example
+
+```
+hello react world
+```
+
+↓
+
+```
+Hello React World
+```
+
+---
+
+### 4. Remove Extra Spaces
+
+Removes unnecessary spaces between words.
+
+---
+
+### 5. Copy Text
+
+Copies the current text into the clipboard.
+
+---
+
+### 6. Italic Converter
+
+Displays the entered text in italic style.
+
+---
+
+### 7. Clear Text
+
+Removes all text from the textarea.
+
+---
+
+### 8. Text Summary
+
+Displays
+
+- Total Words
+- Total Characters
+- Estimated Reading Time
+
+---
+
+### 9. Preview
+
+Shows the processed text in real time.
+
+---
+
+## 📸 Application Preview
+
+Home Page
+
+- Navigation Bar
+- Text Area
+- Utility Buttons
+- Summary Section
+- Preview Section
+
+---
+
+## 🎯 Learning Outcomes
+
+This project demonstrates
+
+- React Functional Components
+- React Hooks (useState)
+- Event Handling
+- Props
+- Conditional Rendering
+- String Manipulation
+- Bootstrap Integration
+- Responsive Web Design
+
+---
+
+## 🔮 Future Enhancements
+
+- Text to Speech
+- Speech to Text
+- Download as PDF
+- Download as DOCX
+- Word Frequency Analysis
+- Grammar Checker
+- Spell Checker
+- Translation
+- Find and Replace
+- Theme Customization
+- Font Size Controller
+- Undo / Redo
+
+---
+
+## 👨‍💻 Author
+
+Balaji Sapkal
+
+Java Full Stack Developer
+
+React | Java | Spring Boot
